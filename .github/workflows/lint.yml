@@ -48,7 +48,7 @@ jobs:
         uses: Capricornus007/repo/.github/actions/setup-gcl@master
         with:
           version: v2.15.0
-          xtools: v0.52.0
+          xtools: v0.53.1-0.20261130225650-ddc11b0ffe2a
           goos: ${{ matrix.goos }}
           goarch: ${{ matrix.goarch }}
       - name: Run golangci-lint
